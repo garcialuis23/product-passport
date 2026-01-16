@@ -1,1 +1,0 @@
--- Datos de prueba iniciales para Supabase
