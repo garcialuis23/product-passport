@@ -13,7 +13,7 @@ A comprehensive digital product authentication platform where brands create and 
 - [Getting Started](#getting-started)
 - [Development](#development)
 - [Testing](#testing)
-- [Contributing](#contributing)
+- [Contributing](#contributing) 
 
 ---
 
